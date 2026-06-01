@@ -1,0 +1,10 @@
+Package: fun.tica.kakaotweaks
+Name: KakaoTweaks
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: An iOS tweak that adds more features to KakaoTalk
+Homepage: https://github.com/dn1t/KakaoTweaks
+Maintainer: David Lee
+Author: David Lee
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
